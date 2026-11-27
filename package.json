@@ -1,0 +1,35 @@
+{
+  "name": "@satisla/ecommerce-geo-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript kit for E-Commerce GEO (Google AI Overviews, Query Fan-Out FAQs, Product/FAQPage JSON-LD, and llms.txt generation).",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "geo",
+    "seo",
+    "ai-overviews",
+    "query-fan-out",
+    "json-ld",
+    "faqpage",
+    "llms-txt",
+    "ecommerce",
+    "nextjs",
+    "satisla"
+  ],
+  "author": "Satisla <dev@satisla.com>",
+  "homepage": "https://satisla.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/satisla/ecommerce-geo-kit.git"
+  }
+}
